@@ -1,0 +1,5 @@
+.git/
+.crystal/
+lib/
+bin/
+*.dwarf

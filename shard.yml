@@ -1,0 +1,18 @@
+name: gpgme
+version: 0.1.0
+
+authors:
+  - Your Name <your.email@example.com>
+
+description: |
+  Crystal bindings for GPGME (GnuPG Made Easy) library.
+  Provides a clean, easy-to-use API for GPG operations including
+  key management, encryption, decryption, signing, and verification.
+
+crystal: ">= 1.0.0"
+
+license: MIT
+
+targets:
+  gpgme:
+    main: src/gpgme.cr
